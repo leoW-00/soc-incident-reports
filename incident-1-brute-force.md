@@ -18,6 +18,7 @@ This repository contains my hands-on cybersecurity investigations using platform
 - Wireshark
 - VirusTotal
 - splunk
-
+- letsdefend SIEM
+  
 ---
 📌 Goal: Become a professional SOC Analyst
