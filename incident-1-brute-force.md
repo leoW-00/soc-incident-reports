@@ -15,10 +15,9 @@ This repository contains my hands-on cybersecurity investigations using platform
 - Malware Alert Investigation (coming soon)
 
 ## 🧰 Tools Used
-- LetsDefend SIEM
 - Wireshark
 - VirusTotal
-- AbuseIPDB
+- splunk
 
 ---
 📌 Goal: Become a professional SOC Analyst
